@@ -113,7 +113,7 @@
     "@rollup/plugin-node-resolve": "^13.3.0",
     "@rollup/plugin-replace": "^4.0.0",
     "autoprefixer": "^10.4.7",
-    "bundlewatch": "^0.3.3",
+    "bundlewatch": "^1.2.0",
     "clean-css-cli": "^5.6.0",
     "cross-env": "^7.0.3",
     "eslint": "^8.19.0",
@@ -124,7 +124,7 @@
     "find-unused-sass-variables": "^4.0.4",
     "globby": "^11.1.0",
     "hammer-simulator": "0.0.1",
-    "hugo-bin": "^0.89.0",
+    "hugo-bin": "^0.169.0",
     "ip": "^2.0.0",
     "jquery": "^3.6.0",
     "karma": "^6.4.0",
@@ -149,7 +149,7 @@
     "stylelint": "^14.9.1",
     "stylelint-config-twbs-bootstrap": "^4.0.0",
     "terser": "^5.14.1",
-    "vnu-jar": "21.10.12"
+    "vnu-jar": "26.2.1"
   },
   "files": [
     "dist/{css,js}/*.{css,js,map}",
